@@ -17,6 +17,7 @@ public class Menu {
             System.out.println("1. Ver miembros");
             System.out.println("2. Ver tecnologías");
             System.out.println("3. Ver información del proyecto");
+            System.out.println("4. Ver asignaturas");
             System.out.println("0. Salir");
             System.out.println();
 
@@ -35,6 +36,10 @@ public class Menu {
                 case 3:
                     System.out.println("Información del proyecto");
                     break;
+                    
+                case 4:
+    		    MostrarAsignaturas.mostrarAsignaturas();
+    		    break;   
 
                 case 0:
                     System.out.println("Saliendo del programa...");
