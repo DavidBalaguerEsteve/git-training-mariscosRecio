@@ -6,6 +6,9 @@
 - Mateo
 - Xavi
 
+## Descripción
+Herramienta colaborativa desarrollada en Java.
+
 ## Objetivo
 Práctica de introducción al trabajo colaborativo con Git y GitHub.
 
