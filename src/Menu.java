@@ -21,7 +21,11 @@ public class Menu {
             System.out.println();
 
             System.out.print("Selecciona una opción: ");
-            opcion = sc.nextInt();
+            try {
+                opcion = Integer.parseInt(sc.nextLine().trim());
+            } catch (NumberFormatException e) {
+                opcion = -1;
+            }
 
             switch (opcion) {
                 case 1:
@@ -41,7 +45,7 @@ public class Menu {
                     break;
 
                 default:
-                    System.out.println("Opción incorrecta");
+                    System.out.println("Opción no válida. Elige una de las opciones del menú.");
             }
 
             System.out.println();
