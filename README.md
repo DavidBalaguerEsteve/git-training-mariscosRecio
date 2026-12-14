@@ -6,7 +6,7 @@ Se ha implementado la visualización de estadísticas del equipo.
 - Método para calcular y mostrar las estadísticas.
 
 ## Issue relacionada
-Closes #N
+Closes #5
 
 ## Cómo probarlo
 1. Ejecutar la aplicación.
