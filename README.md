@@ -6,8 +6,11 @@
 - Mateo
 - Xavi
 
+## Descripción
+Aplicación para gestionar equipos de desarrollo.
+
 ## Objetivo
-Team Generator es una aplicación Java que permite consultar información del equipo de desarrollo.
+Práctica de introducción al trabajo colaborativo con Git y GitHub
 
 ## Funcionalidades
 - Menú principal
