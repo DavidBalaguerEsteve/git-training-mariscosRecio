@@ -1,11 +1,14 @@
 public class InfoProyecto {
 
     public static void mostrarInfo() {
-        System.out.println("=== INFORMACIÓN DEL PROYECTO ===");
-        System.out.println("Aplicación: Team Generator");
-        System.out.println("Asignatura: Proyecto Intermodular - 2.º DAM");
-        System.out.println("Objetivo: Práctica de trabajo colaborativo con Git y GitHub");
-        System.out.println("Funcionalidad: Información del proyecto");
-        System.out.println("=================================");
+        System.out.println("INFORMACION DEL PROYECTO");
+
+        System.out.println("Nombre: Team Generator");
+
+        System.out.println("Descripcion: Aplicacion para gestionar " + "equipos de desarrollo.");
+
+        System.out.println("Finalidad: Facilitar la organizacion " + "y gestion de equipos de trabajo.");
+
+        System.out.println("Asignatura: Proyecto Intermodular - 2 DAM");
     }
 }
