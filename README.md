@@ -7,7 +7,7 @@
 - Xavi
 
 ## Objetivo
-Práctica de introducción al trabajo colaborativo con Git y GitHub.
+Team Generator es una aplicación Java que permite consultar información del equipo de desarrollo.
 
 ## Funcionalidades
 - Menú principal
